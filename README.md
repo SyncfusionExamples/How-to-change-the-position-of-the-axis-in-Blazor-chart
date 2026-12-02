@@ -1,14 +1,60 @@
-# How-to-change-the-position-of-the-axis-in-Blazor-chart
+# How to Change the Position of the Axis in Blazor Chart
 
-This article explains how to change the position of the axis in blazor chart component.
+## Overview
 
-**Changing the axis position using OpposedPosition property**
+This sample demonstrates how to change the default placement of chart axes in Syncfusion [Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) component.
 
-[Blazor chart](https://www.syncfusion.com/blazor-components/blazor-charts) supports to positioning the chart axis on its default position or to the other side of the chart. To change the axis position, set the [OpposedPosition](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartCommonAxis.html#Syncfusion_Blazor_Charts_ChartCommonAxis_OpposedPosition) property to **true** in the [ChartAxis](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartAxis.html#Syncfusion_Blazor_Charts_ChartAxis__ctor).
+**Changing the axis position using OpposedPosition property**:
 
-The following code example illustrates how to change the position of chart axis.
+[Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) supports to positioning the chart axis on its default position or to the other side of the chart. To change the axis position, set the [OpposedPosition](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartCommonAxis.html#Syncfusion_Blazor_Charts_ChartCommonAxis_OpposedPosition) property to **true** in the [ChartAxis](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartAxis.html#Syncfusion_Blazor_Charts_ChartAxis__ctor).
 
-**C#**
+## Features
+
+- **Custom axis positioning** - Demonstrates how to change the position of chart axes to meet specific visualization requirements.
+- **Axis crossing support** - Configures axes to intersect at custom values for enhanced data representation.
+- **Flexible Chart layouts** - Allows axes to be positioned at different locations instead of the default chart boundaries.
+- **Enhanced data visualization** - Improves chart readability by aligning axes with important data ranges or reference points.
+- **Custom axis configuration** - Showcases how to customize axis placement, crossing values, and rendering behavior.
+- **Improved analytical insights** - Helps users interpret data more effectively by emphasizing key regions within the chart.
+- **Interactive Chart experience** - Combines custom axis positioning with chart features such as tooltips, legends, and data labels.
+- **Dynamic data representation** - Supports visualizing positive and negative values with axes positioned relative to the dataset.
+- **Syncfusion Chart integration** - Demonstrates axis customization capabilities available in the Syncfusion Blazor Chart component.
+
+## Prerequisites
+
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
+
+## How to run the project
+
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`AxisPosition.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `AxisPosition.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## Code example:
 
 ```cshtml
 @using Syncfusion.Blazor.Charts
@@ -64,3 +110,8 @@ For current customers, you can check out our components from the [License and Do
 
 If you have any queries or require clarifications, please let us know in the comments section below. You can also contact us through our [support forums](https://www.syncfusion.com/forums), [support portal](https://support.syncfusion.com/create), or [feedback portal](https://www.syncfusion.com/feedback/blazor-components?control=charts). We are always happy to assist you!
 
+## References
+
+* **Documentation**: https://help.syncfusion.com/chart-sdk/blazor/charts/chart-types/column
+
+* **Online example**: https://blazor.syncfusion.com/demos/chart/column?theme=fluent2
