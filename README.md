@@ -2,7 +2,7 @@
 
 ## Overview
 
-This sample demonstrates how to change the default placement of chart axes in Syncfusion [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts).
+This sample demonstrates how to change the default placement of chart axes in Syncfusion [Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) component.
 
 **Changing the axis position using OpposedPosition property**:
 
